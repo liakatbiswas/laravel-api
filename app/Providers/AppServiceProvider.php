@@ -19,6 +19,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        // Return JSON without the "data" wrapper
+        // JsonResource::withoutWrapping();
     }
 }
